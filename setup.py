@@ -28,7 +28,7 @@ setup(
         "uw-django-saml2~=1.8",
         "django-person-client~=2.1",
         "django-userservice~=3.2",
-        "django-supporttools~=4.0",
+        "django-supporttools~=4.0,>=4.0.1",
         "django-persistent-message~=1.3",
         "azure-storage-blob~=12.25",
         "google-cloud-storage>=2.0.0",
