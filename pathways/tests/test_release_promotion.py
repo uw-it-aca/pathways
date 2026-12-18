@@ -546,7 +546,7 @@ class DataReleaseSpaToolViewTestCase(TestCase):
     """Test the SPA tool view."""
 
     @patch("pathways.views.is_member_of_group", return_value=True)
-    @patch("supporttools.templatetags.vite._load_manifest")
+    @patch("supporttools.templatetags.supporttools_vite._load_manifest")
     def test_registered_spa_page(self, mock_manifest, mock_is_member):
         mock_manifest.return_value = {
             "pathways_vue/support/data-release-promotion.js": {
